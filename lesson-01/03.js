@@ -5,4 +5,10 @@
 */
 
 // your code
-let sum
+let sum = 1;
+let operator = 1;
+
+while (operator <= 20) {
+  operator = operator + 2;
+  sum = sum + operator;
+}

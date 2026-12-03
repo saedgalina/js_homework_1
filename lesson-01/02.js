@@ -10,9 +10,7 @@ let factorial = 1;
 let addend = 2;
 let counter = 1;
 
-while (counter < 10) {
-  factorial = factorial + addend;
+while (addend <= 10) {
+  factorial *= addend;
   addend++;
-  counter++;
 }
-
