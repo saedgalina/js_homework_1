@@ -8,7 +8,7 @@
 let sum = 1;
 let operator = 1;
 
-while (operator <= 20) {
+while (operator <= 19) {
   operator = operator + 2;
   sum = sum + operator;
 }
