@@ -5,7 +5,7 @@
 let sum = 1;
 let add = 2;
 
-while (add < 21) {
+while (add <= 20) {
   sum = sum + add;
   add++;
 }
