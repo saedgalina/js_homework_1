@@ -6,9 +6,9 @@
 
 // your code
 let sum = 1;
-let operator = 1;
+let slog = 1;
 
-while (operator <= 19) {
-  operator = operator + 2;
-  sum = sum + operator;
+while (slog <= 20) {
+  slog = slog + 2;
+  sum = sum + slog;
 }
