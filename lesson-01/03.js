@@ -5,10 +5,13 @@
 */
 
 // your code
-let sum = 1;
-let slog = 1;
+let sum = 0;
+let slog = 0;
 
 while (slog <= 20) {
-  slog = slog + 2;
-  sum = sum + slog;
+  if (slog % 2 !== 0) {
+    sum += slog;
+  }
+  slog++;
 }
+console.log(sum);
