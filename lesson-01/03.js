@@ -8,7 +8,7 @@
 let sum = 0;
 let slog = 0;
 
-while (slog <= 20) {
+while (slog <= 21) {
   if (slog % 2 !== 0) {
     sum += slog;
   }
