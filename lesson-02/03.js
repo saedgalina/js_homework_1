@@ -4,16 +4,16 @@
  * Результат сохраните в переменной grade.
  */
 
-const score = 70; // тестовое значение, можно изменять
+const score = 45; // тестовое значение, можно изменять
 let grade;
 // your code
 if (score < 50) {
-  grade = F;
+  grade = "F";
 } else if (score < 70) {
-  grade = D;
+  grade = "D";
 } else if (score < 80) {
-  grade = C;
+  grade = "C";
 } else if (score < 90) {
-  grade = B;
-} else grade = A;
-console.log();
+  grade = "B";
+} else grade = "A";
+console.log(grade);
